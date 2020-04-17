@@ -1,2 +1,3 @@
 # WORKING TITLE
 ## Current Manifesto 
+In this single player stage, I want a player to "activate" Hell and then work their way out. What would once be an ordinary room that raises no need for alarm will be filled with lava that the player must then jump to escape. As the player travels, they'll find more lava and monsters to increase the danger until they get to a tower of water that will carry them to safety- but must be ever mindful of the monsters that still stand in their way. 
