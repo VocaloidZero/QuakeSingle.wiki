@@ -24,8 +24,9 @@ My grayboxing is nearly finished for the most part; the only thing I have left t
 
 With the majority of my map grayboxed, I went ahead and pushed a commit. The "refreshing repository" has been haunting me all day. I went and tried to do some research of a fix, but didn't quite understand what to do and there were only a few posts with my same problem. Something to do with the logs. I've reached out to someone on Github for a response and waiting for that.
 
-# 4/28/2020- Grayboxing and GitHub Issue
+# 4/28/2020- Grayboxing Video
 
 ***
 [Grayboxing Overview](https://youtu.be/hW7Re1ty32c) video added!
-A brief look at the work so far.
+
+A brief look at the work so far and my ideas going into the level. 
