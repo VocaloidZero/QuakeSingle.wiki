@@ -1,4 +1,4 @@
-Welcome to the QuakeSingle wiki!
+Welcome to the Lava Lab wiki!
 
 * [Project Manifesto](https://github.com/VocaloidZero/QuakeSingle/wiki/Project-Manifesto)
 * [Process Journal](https://github.com/VocaloidZero/QuakeSingle/wiki/Process-Journal)
