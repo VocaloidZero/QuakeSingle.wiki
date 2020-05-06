@@ -30,3 +30,14 @@ With the majority of my map grayboxed, I went ahead and pushed a commit. The "re
 [Grayboxing Overview](https://youtu.be/hW7Re1ty32c) video added!
 
 A brief look at the work so far and my ideas going into the level. 
+
+# 5/5/2020- Ups and Downs.
+
+***
+My GitHub issue has been resolved, so that's one major thing I don't have to worry about. I was really concerned I'd lose any progress if I were to continue working.
+
+But now I've run into new problems concerning my original idea. When I was having problems raising my lava for the starting room, I went to Martin seeing as how his last level design revolved around raising and lowering floors. As it turns out: liquids turn to solids with the func door trigger. This means my lava at the intro and the water ride at the end are no longer viable.
+
+Not all is bad... I'm thinking maybe the starting room will establish what used to be/is normal. Opening the door will insinuate the player has activated something that deviates from that norm due to the contrast of the two areas. For the water spout, I can just have it as a platform. To me, that keeps more in line with the the previously established lab and helps connect the two environments. I would've liked the water so there was a contrast of elements and a fun way of finishing a level, but this can work, too. 
+
+Maybe this will turn into a mini hell simulator.  
