@@ -48,3 +48,10 @@ Maybe this will turn into a mini hell simulator.
 [Functionalities](https://youtu.be/aO2YKzmuduk) video added!
 
 Briefly go over what has changed over the course of the making as I struggle with the trackpad. As I was explaining, I noticed a few errors and have made the necessary adjustments. 
+
+# 5/11/2020- Final Walkthrough Video
+
+***
+[Walkthrough](https://youtu.be/oOAFQhM9ISg) video added!
+
+The final product! I also explain any more thought processes behind texturing or changes I made since last video/playtesting.
