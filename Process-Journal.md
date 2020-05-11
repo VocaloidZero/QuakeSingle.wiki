@@ -55,3 +55,7 @@ Briefly go over what has changed over the course of the making as I struggle wit
 [Walkthrough](https://youtu.be/oOAFQhM9ISg) video added!
 
 The final product! I also explain any more thought processes behind texturing or changes I made since last video/playtesting.
+
+# 5/11/2020
+![Finished layout map](https://i.imgur.com/ODz01Xg.jpg)
+Updated the top down view of the map.
