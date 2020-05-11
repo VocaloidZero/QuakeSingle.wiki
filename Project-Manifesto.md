@@ -1,3 +1,6 @@
 # Lava Lab
-## Current Manifesto 
+## Last Manifesto
 In this single player stage, I want a player to "activate" Hell and then work their way out. What would once be an ordinary room, perhaps a laboratory, that raises no need for alarm will be filled with lava that the player must then jump to escape. As the player travels, they'll find more lava and monsters to increase the sense of danger and caution until they get to a tower of water that will carry them to safety- but must be ever mindful of the monsters that still stand in their way. The aim is to be mindful of where you step and feeling nervous as distractions can throw you off. But, at the same time, feeling a sense of accomplishment when it is all pulled off. 
+
+## Current Manifesto 
+This single stage would be the starting map of an episode, so it eases the player in fairly easily. It introduces the concept of a lab simulation of Hell, which is activated by the player at the start of the map and then progressed through. As the map progresses and introduces new dangerous elements such as lava and enemies, it gradually becomes more difficult until the hectic nature of the final room.  
